@@ -1,0 +1,5 @@
+/home/catgame345/Escritorio/proyects/pico/test/build/pioasm-install/pioasm/pioasm
+/home/catgame345/Escritorio/proyects/pico/test/build/pioasm-install/pioasm/pioasmTargets.cmake
+/home/catgame345/Escritorio/proyects/pico/test/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/home/catgame345/Escritorio/proyects/pico/test/build/pioasm-install/pioasm/pioasmConfig.cmake
+/home/catgame345/Escritorio/proyects/pico/test/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

@@ -1,0 +1,2 @@
+/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool-build/enc_bootloader_mbedtls/CMakeFiles/edit_cache.dir
+/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool-build/enc_bootloader_mbedtls/CMakeFiles/rebuild_cache.dir
