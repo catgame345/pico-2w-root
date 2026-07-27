@@ -1,7 +1,0 @@
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/picotool
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/picotoolTargets.cmake
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/picotoolTargets-release.cmake
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/picotoolConfig.cmake
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/picotoolConfigVersion.cmake
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/enc_bootloader.elf
-/home/catgame345/Escritorio/proyects/pico/test/build/_deps/picotool/enc_bootloader_mbedtls.elf
